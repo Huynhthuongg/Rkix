@@ -1,0 +1,6 @@
+{
+  "name": "RKix.ai",
+  "description": "An autonomous software factory console with a fully responsive mobile-first drawer navigation layout, dynamic telemetry logs, and an interactive Developer Settings & Utilities panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
